@@ -1,0 +1,423 @@
+{
+  "yearly_attendance": [
+    {
+      "year": 2021,
+      "session": "August",
+      "registered": 767700,
+      "appeared": 481419
+    },
+    {
+      "year": 2022,
+      "session": "June",
+      "registered": 872432,
+      "appeared": 769589
+    },
+    {
+      "year": 2023,
+      "session": "January",
+      "registered": 860064,
+      "appeared": 823967
+    },
+    {
+      "year": 2024,
+      "session": "January",
+      "registered": 1221624,
+      "appeared": 1170048
+    },
+    {
+      "year": 2026,
+      "session": "January",
+      "registered": 1452000,
+      "appeared": 1371172
+    }
+  ],
+  "cutoff_2026": [
+    {
+      "category": "General (UR)",
+      "percentile": 93.4123549,
+      "qualified": 96873
+    },
+    {
+      "category": "Gen-EWS",
+      "percentile": 82.4164528,
+      "qualified": 25009
+    },
+    {
+      "category": "OBC-NCL",
+      "percentile": 80.9232583,
+      "qualified": 67597
+    },
+    {
+      "category": "SC",
+      "percentile": 63.9172792,
+      "qualified": 37522
+    },
+    {
+      "category": "ST",
+      "percentile": 52.0174712,
+      "qualified": 18790
+    },
+    {
+      "category": "UR-PwBD",
+      "percentile": 0.0023186,
+      "qualified": 4391
+    }
+  ],
+  "advanced_2026": {
+    "total_appeared": 179694,
+    "total_qualified": 56880,
+    "female_qualified": 10107,
+    "male_qualified": 46773,
+    "top_performers": [
+      {
+        "rank": "AIR 1",
+        "name": "Shubham Kumar",
+        "score": "330 / 360"
+      },
+      {
+        "rank": "AIR 2",
+        "name": "Kabir Chhillar",
+        "score": "329 / 360"
+      },
+      {
+        "rank": "AIR 3",
+        "name": "Jatin Chahar",
+        "score": "319 / 360"
+      },
+      {
+        "rank": "Female Topper (AIR 77)",
+        "name": "Arohi Deshpande",
+        "score": "280 / 360"
+      }
+    ],
+    "rank_list_cutoffs": [
+      {
+        "category": "CRL",
+        "min_subject": 8,
+        "min_aggregate": 92,
+        "aggregate_percent": 25.56
+      },
+      {
+        "category": "OBC-NCL",
+        "min_subject": 7,
+        "min_aggregate": 82,
+        "aggregate_percent": 22.78
+      },
+      {
+        "category": "GEN-EWS",
+        "min_subject": 7,
+        "min_aggregate": 82,
+        "aggregate_percent": 22.78
+      },
+      {
+        "category": "SC",
+        "min_subject": 4,
+        "min_aggregate": 46,
+        "aggregate_percent": 12.78
+      },
+      {
+        "category": "ST",
+        "min_subject": 4,
+        "min_aggregate": 46,
+        "aggregate_percent": 12.78
+      }
+    ]
+  },
+  "score_percentile": {
+    "2025": [
+      {
+        "score": "300-281",
+        "percentile": "100 - 99.99989145",
+        "rank": "1 - 20"
+      },
+      {
+        "score": "271 - 280",
+        "percentile": "99.994681 - 99.997394",
+        "rank": "80-24"
+      },
+      {
+        "score": "263 - 270",
+        "percentile": "99.990990 - 99.994029",
+        "rank": "83-55"
+      },
+      {
+        "score": "250 - 262",
+        "percentile": "99.977205 - 99.988819",
+        "rank": "210 - 85"
+      },
+      {
+        "score": "241 - 250",
+        "percentile": "99.960163 - 99.975034",
+        "rank": "367 - 215"
+      },
+      {
+        "score": "231 - 240",
+        "percentile": "99.934980 - 99.956364",
+        "rank": "599 - 375"
+      },
+      {
+        "score": "221 - 230",
+        "percentile": "99.901113 - 99.928901",
+        "rank": "911 - 610"
+      },
+      {
+        "score": "211 - 220",
+        "percentile": "99.851616 - 99.893732",
+        "rank": "1367 - 920"
+      },
+      {
+        "score": "201 - 210",
+        "percentile": "99.795063 - 99.845212",
+        "rank": "1888 - 1375"
+      },
+      {
+        "score": "191 - 200",
+        "percentile": "99.710831 - 99.782472",
+        "rank": "2664 - 1900"
+      },
+      {
+        "score": "181 - 190",
+        "percentile": "99.597399 - 99.688579",
+        "rank": "3710 - 2700"
+      },
+      {
+        "score": "171 - 180",
+        "percentile": "99.456939 - 99.573193",
+        "rank": "5003- 3800"
+      },
+      {
+        "score": "161 - 170",
+        "percentile": "99.272084 - 99.431214",
+        "rank": "6706 - 5100"
+      },
+      {
+        "score": "151 - 160",
+        "percentile": "99.028614 - 99.239737",
+        "rank": "8949 - 6800"
+      },
+      {
+        "score": "141 - 150",
+        "percentile": "98.732389 - 98.990296",
+        "rank": "11678 - 9000"
+      },
+      {
+        "score": "131 - 140",
+        "percentile": "98.317414 - 98.666935",
+        "rank": "15501 - 11800"
+      },
+      {
+        "score": "121 - 130",
+        "percentile": "97.811260 - 98.254132",
+        "rank": "20164 - 15700"
+      },
+      {
+        "score": "111 - 120",
+        "percentile": "97.142937 - 97.685672",
+        "rank": "26321 - 20500"
+      },
+      {
+        "score": "101 - 110",
+        "percentile": "96.204550 - 96.978272",
+        "rank": "34966 - 26500"
+      },
+      {
+        "score": "91 - 100",
+        "percentile": "94.998594 - 96.064850",
+        "rank": "46076 - 35000"
+      },
+      {
+        "score": "81 - 90",
+        "percentile": "93.471231 - 94.749479",
+        "rank": "60147 - 46500"
+      },
+      {
+        "score": "71 - 80",
+        "percentile": "91.072128 - 93.152971",
+        "rank": "82249 - 61000"
+      },
+      {
+        "score": "61 - 70",
+        "percentile": "87.512225 - 90.702200",
+        "rank": "115045 - 83000"
+      },
+      {
+        "score": "51 - 60",
+        "percentile": "82.016062 - 86.907944",
+        "rank": "165679 - 117000"
+      },
+      {
+        "score": "41 - 50",
+        "percentile": "73.287808 - 80.982153",
+        "rank": "246089 - 166000"
+      },
+      {
+        "score": "31 - 40",
+        "percentile": "58.151490 - 71.302052",
+        "rank": "385534 - 264383"
+      }
+    ],
+    "2024": [
+      {
+        "score": "286 - 292",
+        "percentile": "99.99826992 - 99.99890732",
+        "rank": "19 - 12"
+      },
+      {
+        "score": "280 - 284",
+        "percentile": "99.99617561 - 99.99790569",
+        "rank": "42 - 23"
+      },
+      {
+        "score": "268 - 279",
+        "percentile": "99.9903477 - 99.99417236",
+        "rank": "106 - 64"
+      },
+      {
+        "score": "250 - 267",
+        "percentile": "99.95228221 - 99.99016588",
+        "rank": "524 - 108"
+      },
+      {
+        "score": "231 - 249",
+        "percentile": "99.87388826 - 99.95028296",
+        "rank": "1385 - 546"
+      },
+      {
+        "score": "215 - 230",
+        "percentile": "99.74522293 - 99.87006821",
+        "rank": "2789 - 1421"
+      },
+      {
+        "score": "200 - 214",
+        "percentile": "99.57503767 - 99.73930423",
+        "rank": "4687 - 2863"
+      },
+      {
+        "score": "189 - 199",
+        "percentile": "99.39319174 - 99.58015841",
+        "rank": "6684 - 4830"
+      },
+      {
+        "score": "175 - 188",
+        "percentile": "99.02150308 - 99.3487614",
+        "rank": "10746 - 7152"
+      },
+      {
+        "score": "160 - 174",
+        "percentile": "98.52824118 - 98.99673561",
+        "rank": "16103 - 11018"
+      },
+      {
+        "score": "149 - 159",
+        "percentile": "98.07460828 - 98.49801724",
+        "rank": "21145 - 14695"
+      },
+      {
+        "score": "132 - 148",
+        "percentile": "97.0109678 - 97.95707774",
+        "rank": "32286 - 22238"
+      },
+      {
+        "score": "120 - 131",
+        "percentile": "96.0887115 - 96.93721175",
+        "rank": "43174 - 33636"
+      },
+      {
+        "score": "110 - 119",
+        "percentile": "95.05625075 - 95.893027",
+        "rank": "54293 - 44115"
+      },
+      {
+        "score": "102 - 109",
+        "percentile": "94.01228357 - 94.86737888",
+        "rank": "65758 - 55269"
+      },
+      {
+        "score": "95 - 101",
+        "percentile": "93.05600452 - 93.88922802",
+        "rank": "76280 - 66909"
+      },
+      {
+        "score": "89 - 94",
+        "percentile": "92.05811428 - 92.88745528",
+        "rank": "87219 - 78111"
+      },
+      {
+        "score": "79 - 88",
+        "percentile": "90.0448455 - 91.7917719",
+        "rank": "109320 - 90144"
+      },
+      {
+        "score": "82 - 87",
+        "percentile": "84.56209331 - 91.56917495",
+        "rank": "169542 - 92303"
+      },
+      {
+        "score": "41 - 61",
+        "percentile": "70.28300307 - 84.22540213",
+        "rank": "326517 - 173239"
+      },
+      {
+        "score": "1 - 40",
+        "percentile": "6.68590788 - 69.5797271",
+        "rank": "1025009 - 334080"
+      }
+    ]
+  },
+  "yearly_cutoffs": [
+    {
+      "year": 2021,
+      "General": 87.8992241,
+      "EWS": 66.2214845,
+      "OBC_NCL": 68.0234447,
+      "SC": 46.8825338,
+      "ST": 34.6728999,
+      "PwD": 0.0096375
+    },
+    {
+      "year": 2022,
+      "General": 88.4121383,
+      "EWS": 63.1114141,
+      "OBC_NCL": 67.0090297,
+      "SC": 43.0820954,
+      "ST": 26.7771328,
+      "PwD": 0.0031029
+    },
+    {
+      "year": 2023,
+      "General": 90.7788642,
+      "EWS": 75.6229025,
+      "OBC_NCL": 73.6114227,
+      "SC": 51.9776027,
+      "ST": 37.2348772,
+      "PwD": 0.0013527
+    },
+    {
+      "year": 2024,
+      "General": 93.2362181,
+      "EWS": 81.3266412,
+      "OBC_NCL": 79.6757881,
+      "SC": 60.0923182,
+      "ST": 46.697584,
+      "PwD": 0.00187
+    },
+    {
+      "year": 2025,
+      "General": 93.1023262,
+      "EWS": 80.3830119,
+      "OBC_NCL": 79.4313582,
+      "SC": 61.1526933,
+      "ST": 47.9026465,
+      "PwD": 0.0079349
+    },
+    {
+      "year": 2026,
+      "General": 93.4123549,
+      "EWS": 82.4164528,
+      "OBC_NCL": 80.9232583,
+      "SC": 63.9172792,
+      "ST": 52.0174712,
+      "PwD": 0.0023186
+    }
+  ]
+}

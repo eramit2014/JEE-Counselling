@@ -1,0 +1,782 @@
+
+--- PAGE 1 ---
+Institute Name
+Program Name
+Quota
+Alloted 
+Category
+Alloted 
+Subcategory
+Allotted 
+Gender
+State 
+Opening 
+Rank
+State 
+Closing 
+Rank
+Anjaneya University, Raipur
+Computer Science & Engineering
+State Quota
+Open
+NO
+Both
+4261
+5831
+Anjaneya University, Raipur
+Computer Science & Engineering
+State Quota
+Open
+NO
+Female
+2469
+2469
+Anjaneya University, Raipur
+Mechanical Engineering
+State Quota
+Open
+NO
+Both
+4165
+4165
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Civil Engineering
+State Quota
+Open
+NO
+Both
+1829
+5099
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Civil Engineering
+State Quota
+Open
+NO
+Female
+824
+6098
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering
+State Quota
+OBC
+NO
+Both
+4657
+5182
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering
+State Quota
+OBC
+NO
+Female
+5055
+5055
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering
+State Quota
+Open
+NO
+Both
+88
+4651
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering
+State Quota
+Open
+NO
+Female
+350
+1876
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering
+State Quota
+ST
+NO
+Female
+4884
+4884
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+OBC
+NO
+Both
+1713
+2176
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+OBC
+NO
+Female
+1790
+1790
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+Open
+NO
+Both
+520
+1636
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+Open
+NO
+Female
+575
+1237
+B.Tech Round-1 OR-CR Session 2025-26
+Page 1 of 40
+
+--- PAGE 2 ---
+Institute Name
+Program Name
+Quota
+Alloted 
+Category
+Alloted 
+Subcategory
+Allotted 
+Gender
+State 
+Opening 
+Rank
+State 
+Closing 
+Rank
+B.Tech Round-1 OR-CR Session 2025-26
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+SC
+NO
+Both
+2559
+4755
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Computer Science & Engineering 
+(Artificial Intelligence and Machine 
+Learning)
+State Quota
+ST
+NO
+Female
+2963
+4814
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Electronics and Computer 
+Engineering
+State Quota
+Open
+NO
+Both
+3211
+5991
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Electronics and Computer 
+Engineering
+State Quota
+Open
+NO
+Female
+2305
+4828
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Electrical & Electronics Engineering
+State Quota
+Open
+NO
+Both
+1436
+3914
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Electrical & Electronics Engineering
+State Quota
+Open
+NO
+Female
+2893
+2893
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Electrical Engineering
+State Quota
+Open
+NO
+Both
+1500
+6109
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Mechanical Engineering
+State Quota
+Open
+NO
+Both
+2847
+5903
+BHILAI INSTITUTE OF TECHNOLOGY 
+RAIPUR
+Mechanical Engg. (Industry 
+Integrated)
+State Quota
+Open
+NO
+Both
+2920
+2920
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+OBC
+NO
+Both
+1756
+2120
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+OBC
+NO
+Female
+1838
+1950
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+Open
+NO
+Both
+181
+1709
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+Open
+NO
+Female
+360
+1446
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+SC
+NO
+Both
+2169
+4810
+Page 2 of 40
+
+--- PAGE 3 ---
+Institute Name
+Program Name
+Quota
+Alloted 
+Category
+Alloted 
+Subcategory
+Allotted 
+Gender
+State 
+Opening 
+Rank
+State 
+Closing 
+Rank
+B.Tech Round-1 OR-CR Session 2025-26
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+ST
+NO
+Both
+1757
+4840
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Civil Engineering
+State Quota
+ST
+NO
+Female
+3341
+3378
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+OBC
+NO
+Both
+172
+278
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+OBC
+NO
+Female
+173
+287
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+Open
+EX
+Both
+246
+246
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+Open
+NO
+Both
+6
+170
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+Open
+NO
+Female
+28
+125
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+SC
+NO
+Both
+618
+1134
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+SC
+NO
+Female
+378
+378
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+ST
+NO
+Both
+835
+4197
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Artificial Intelligence)
+State Quota
+ST
+NO
+Female
+3157
+3311
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+OBC
+NO
+Both
+264
+291
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+OBC
+NO
+Female
+297
+344
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+Open
+EX
+Both
+556
+556
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+Open
+NO
+Both
+14
+247
+Page 3 of 40
+
+--- PAGE 4 ---
+Institute Name
+Program Name
+Quota
+Alloted 
+Category
+Alloted 
+Subcategory
+Allotted 
+Gender
+State 
+Opening 
+Rank
+State 
+Closing 
+Rank
+B.Tech Round-1 OR-CR Session 2025-26
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+Open
+NO
+Female
+194
+262
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+SC
+NO
+Both
+430
+1887
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+SC
+NO
+Female
+1294
+1294
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+ST
+NO
+Both
+557
+4952
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering 
+(Data Science)
+State Quota
+ST
+NO
+Female
+982
+3863
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+OBC
+NO
+Both
+147
+237
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+OBC
+NO
+Female
+183
+226
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+Open
+EX
+Both
+375
+418
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+Open
+FF
+Both
+1694
+1694
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+Open
+NO
+Both
+2
+104
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+Open
+NO
+Female
+21
+165
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+Open
+PH
+Both
+2157
+2157
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+SC
+NO
+Both
+319
+1004
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+SC
+NO
+Female
+387
+500
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+ST
+NO
+Both
+791
+5113
+Page 4 of 40
+
+--- PAGE 5 ---
+Institute Name
+Program Name
+Quota
+Alloted 
+Category
+Alloted 
+Subcategory
+Allotted 
+Gender
+State 
+Opening 
+Rank
+State 
+Closing 
+Rank
+B.Tech Round-1 OR-CR Session 2025-26
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science & Engineering
+State Quota
+ST
+NO
+Female
+596
+4174
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+OBC
+NO
+Both
+465
+555
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+OBC
+NO
+Female
+501
+511
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+Open
+EX
+Both
+299
+299
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+Open
+NO
+Both
+106
+428
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+Open
+NO
+Female
+169
+358
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+Open
+PH
+Both
+152
+152
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+SC
+NO
+Both
+2052
+4908
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Computer Science and Technology
+State Quota
+SC
+NO
+Female
+2558
+2558
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+OBC
+NO
+Both
+1274
+1405
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+OBC
+NO
+Female
+1296
+1339
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+Open
+EX
+Both
+606
+606
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+Open
+NO
+Both
+185
+1215
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+Open
+NO
+Female
+563
+884
+Bhilai Institute of Technology, Bhilai 
+House, Durg
+Electronics & Computer Science
+State Quota
+SC
+NO
+Both
+2483
+2483
+Page 5 of 40

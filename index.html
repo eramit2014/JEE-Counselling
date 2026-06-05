@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoSAA Predictor Analytics</title>
+    <link rel="stylesheet" href="style.css?v=1.0.3">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <h1>JEE Analytics</h1>
+            </div>
+            
+            <div class="filter-section">
+                <h3>Predictor Engine</h3>
+                
+                <div class="input-group">
+                    <label for="rank">Your Rank (CRL or Category)</label>
+                    <input type="number" id="rank" placeholder="e.g. 5000">
+                </div>
+
+                <div class="input-group">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="OPEN">OPEN (CRL)</option>
+                        <option value="OBC-NCL">OBC-NCL</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="EWS">EWS</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="gender">Gender / Pool</label>
+                    <select id="gender">
+                        <option value="ALL">Both / Any</option>
+                        <option value="Gender-Neutral">Gender-Neutral (Male / Gen)</option>
+                        <option value="Female-only (including Supernumerary)">Female-only (including Supernumerary)</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="year">Year</label>
+                    <select id="year">
+                        <option value="2025">2025</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                        <option value="2019">2019</option>
+                        <option value="2018">2018</option>
+                        <option value="2017">2017</option>
+                        <option value="2016">2016</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="round">Round</label>
+                    <select id="round">
+                        <option value="6">6 (Final Round)</option>
+                        <option value="5">5</option>
+                        <option value="4">4</option>
+                        <option value="3">3</option>
+                        <option value="2">2</option>
+                        <option value="1">1</option>
+                    </select>
+                </div>
+
+                <button id="predict-btn" class="btn-primary">Find Colleges</button>
+            </div>
+            
+            <div class="insights-panel">
+                <h4>Quick Insights</h4>
+                <p>💡 <b>Home State Quota:</b> 50% seats in NITs are reserved for candidates from the state where the institute is located.</p>
+                <p>💡 <b>Category Ranks:</b> Use your respective category rank instead of CRL for OBC, SC, ST, EWS.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="tabs-container">
+                <button class="tab-btn active" id="tab-predictor">Predictor Engine</button>
+                <button class="tab-btn" id="tab-score">2026 Score Predictor</button>
+                <button class="tab-btn" id="tab-trends">Trend Analytics</button>
+                <button class="tab-btn" id="tab-nirf">NIRF 2025 Rankings</button>
+                <button class="tab-btn" id="tab-seats">JoSAA Seat Matrix</button>
+                <button class="tab-btn" id="tab-mp-dte">State Counselling (DTE - MP/CG)</button>
+            </div>
+
+            <div id="predictor-view">
+                <header>
+                    <h2>College Possibility Matrix</h2>
+                    <div class="stats" id="result-stats">Enter your rank to see possibilities.</div>
+                </header>
+                
+                <div class="table-container">
+                    <table id="results-table">
+                        <thead>
+                            <tr>
+                                <th>Institute</th>
+                                <th>NIRF</th>
+                                <th>Academic Program</th>
+                                <th>Quota</th>
+                                <th>Category</th>
+                                <th>Closing Rank</th>
+                                <th>Safety Margin</th>
+                            </tr>
+                        </thead>
+                        <tbody id="results-body">
+                            <tr class="empty-state">
+                                <td colspan="7">
+                                    <div class="empty-icon">📊</div>
+                                    <h3>Ready to Predict</h3>
+                                    <p>Fill in the parameters on the left to discover your college options based on historical JoSAA data.</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 2026 SCORE PREDICTOR VIEW -->
+            <div id="score-view" style="display: none;">
+                <header>
+                    <h2>🎯 2026 Score-Based College Predictor</h2>
+                    <div class="stats" id="score-stats">Enter your expected NTA score to see estimated colleges with probability.</div>
+                </header>
+
+                <div class="score-input-bar">
+                    <div class="score-input-group">
+                        <label for="nta-score">Your NTA Score (out of 300)</label>
+                        <input type="number" id="nta-score" min="1" max="300" placeholder="e.g. 180">
+                    </div>
+                    <div class="score-input-group">
+                        <label for="score-category">Category</label>
+                        <select id="score-category">
+                            <option value="OPEN">OPEN (CRL)</option>
+                            <option value="OBC-NCL">OBC-NCL</option>
+                            <option value="SC">SC</option>
+                            <option value="ST">ST</option>
+                            <option value="EWS">EWS</option>
+                        </select>
+                    </div>
+                    <div class="score-input-group">
+                        <label for="score-gender">Gender / Pool</label>
+                        <select id="score-gender">
+                            <option value="ALL">Both / Any</option>
+                            <option value="Gender-Neutral">Gender-Neutral</option>
+                            <option value="Female-only (including Supernumerary)">Female-only</option>
+                        </select>
+                    </div>
+                    <button id="score-predict-btn" class="btn-primary">Predict Colleges</button>
+                </div>
+
+                <div id="score-conversion-card" class="conversion-card" style="display: none;">
+                    <div class="conversion-item">
+                        <span class="conversion-label">NTA Score</span>
+                        <span class="conversion-value" id="conv-score">--</span>
+                    </div>
+                    <div class="conversion-arrow">→</div>
+                    <div class="conversion-item">
+                        <span class="conversion-label">Est. Percentile</span>
+                        <span class="conversion-value" id="conv-percentile">--</span>
+                    </div>
+                    <div class="conversion-arrow">→</div>
+                    <div class="conversion-item">
+                        <span class="conversion-label">Est. Rank</span>
+                        <span class="conversion-value" id="conv-rank">--</span>
+                    </div>
+                    <div class="conversion-arrow">→</div>
+                    <div class="conversion-item">
+                        <span class="conversion-label">Probability Method</span>
+                        <span class="conversion-value" id="conv-method" style="font-size: 0.8rem;">Multi-Year Avg</span>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table id="score-results-table">
+                        <thead>
+                            <tr>
+                                <th>Institute</th>
+                                <th>NIRF</th>
+                                <th>Branch / Program</th>
+                                <th>Quota</th>
+                                <th>Category</th>
+                                <th>Avg Closing Rank</th>
+                                <th>Probability</th>
+                            </tr>
+                        </thead>
+                        <tbody id="score-results-body">
+                            <tr class="empty-state">
+                                <td colspan="7">
+                                    <div class="empty-icon">🎓</div>
+                                    <h3>Score-Based Prediction</h3>
+                                    <p>Enter your expected NTA score above. We'll convert it to an estimated rank using 2025 data and predict your college chances across multiple years.</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="trends-view" style="display: none;">
+                <header>
+                    <h2>JEE Competition Trends &amp; Analytics</h2>
+                    <div class="stats">Showing historical data up to 2026</div>
+                </header>
+                
+                <div class="charts-grid">
+                    <div class="chart-card">
+                        <h3>Registration vs Appearance (Primary Session)</h3>
+                        <canvas id="attendanceChart"></canvas>
+                    </div>
+                    <div class="chart-card">
+                        <h3>2026 Category Cutoff Count</h3>
+                        <canvas id="cutoffChart"></canvas>
+                    </div>
+                    <div class="chart-card" style="grid-column: span 2;">
+                        <h3>Percentile Cutoff Trends (2021 - 2026)</h3>
+                        <canvas id="trendChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="kpi-grid">
+                    <div class="kpi-card">
+                        <h4>2026 Advanced Qualified</h4>
+                        <div class="kpi-value" id="kpi-qualified">--</div>
+                        <p class="kpi-subtext" id="kpi-gender">--</p>
+                    </div>
+                    <div class="kpi-card">
+                        <h4>Top Performers (2026)</h4>
+                        <ul id="kpi-toppers" style="list-style: none; padding-top: 10px; font-size: 0.9rem; color: #cbd5e1;"></ul>
+                    </div>
+                </div>
+
+                <div class="chart-card" style="margin-top: 24px;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+                        <h3>Score vs Percentile vs Rank Reference</h3>
+                        <select id="score-year-select" style="padding: 6px; border-radius: 4px; border: 1px solid var(--border); background: var(--bg); color: var(--text-main);">
+                            <option value="2025">2025</option>
+                            <option value="2024">2024</option>
+                        </select>
+                    </div>
+                    <div class="table-container" style="max-height: 300px; overflow-y: auto;">
+                        <table id="score-rank-table">
+                            <thead>
+                                <tr>
+                                    <th>NTA Score</th>
+                                    <th>Percentile</th>
+                                    <th>Rank</th>
+                                </tr>
+                            </thead>
+                            <tbody id="score-rank-body">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NIRF 2025 RANKINGS VIEW -->
+            <div id="nirf-view" style="display: none; flex-direction: column; flex: 1; overflow: hidden;">
+                <header>
+                    <h2>India Rankings 2025: Engineering (NIRF)</h2>
+                    <div class="stats" id="nirf-stats">Loading rankings...</div>
+                </header>
+                
+                <div class="score-input-bar" style="margin-bottom: 16px;">
+                    <div class="score-input-group" style="flex: 2;">
+                        <label for="nirf-search">Search College / City</label>
+                        <input type="text" id="nirf-search" placeholder="e.g. Madras, NIT, Rourkela, Mumbai...">
+                    </div>
+                    <div class="score-input-group">
+                        <label for="nirf-state-filter">State Filter</label>
+                        <select id="nirf-state-filter">
+                            <option value="ALL">All States</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table id="nirf-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 120px;">NIRF Rank</th>
+                                <th>Institution</th>
+                                <th>City</th>
+                                <th>State</th>
+                                <th style="width: 120px;">Score</th>
+                            </tr>
+                        </thead>
+                        <tbody id="nirf-body">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- JoSAA SEAT MATRIX VIEW -->
+            <div id="seats-view" style="display: none; flex-direction: column; flex: 1; overflow: hidden;">
+                <header>
+                    <h2>JoSAA Seat Matrix 2026</h2>
+                    <div class="stats" id="seats-stats">Loading seat data...</div>
+                </header>
+                
+                <div class="score-input-bar" style="margin-bottom: 16px;">
+                    <div class="score-input-group" style="min-width: 140px;">
+                        <label for="seats-type-filter">Institute Type</label>
+                        <select id="seats-type-filter">
+                            <option value="ALL">All Types</option>
+                            <option value="IIT">IITs</option>
+                            <option value="NIT">NITs</option>
+                            <option value="3IT">IIITs</option>
+                            <option value="CFI">GFTIs</option>
+                        </select>
+                    </div>
+                    <div class="score-input-group" style="flex: 2;">
+                        <label for="seats-inst-search">Search Institute</label>
+                        <input type="text" id="seats-inst-search" placeholder="e.g. Bombay, Trichy, Surathkal...">
+                    </div>
+                    <div class="score-input-group" style="flex: 2;">
+                        <label for="seats-prog-search">Search Branch / Program</label>
+                        <input type="text" id="seats-prog-search" placeholder="e.g. Computer Science, Electrical...">
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table id="seats-table">
+                        <thead>
+                            <tr>
+                                <th>Institute</th>
+                                <th>Academic Program</th>
+                                <th>Quota</th>
+                                <th style="width: 150px; text-align: center;">Gender-Neutral (Total)</th>
+                                <th style="width: 150px; text-align: center;">Female-Only (Total)</th>
+                                <th style="width: 130px; text-align: center;">Grand Total</th>
+                                <th style="width: 100px; text-align: center;">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="seats-body">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- MP STATE COUNSELLING VIEW -->
+            <div id="mp-dte-view" style="display: none; flex-direction: column; flex: 1; overflow: hidden;">
+                <header>
+                    <h2 id="mp-title">State Counselling B.Tech (DTE)</h2>
+                    <div class="stats" id="mp-stats">Loading counselling info...</div>
+                </header>
+
+                <div class="sub-tabs" style="margin-bottom: 20px;">
+                    <button class="sub-tab-btn active" id="subtab-intake">Seat Intake 2026</button>
+                    <button class="sub-tab-btn" id="subtab-cutoff">Cutoff Ranks</button>
+                </div>
+                
+                <div id="mp-intake-section" style="display: flex; flex-direction: column; flex: 1; overflow: hidden;">
+                    <div class="score-input-bar" style="margin-bottom: 16px;">
+                        <div class="score-input-group" style="max-width: 150px;">
+                            <label for="mp-intake-state-select">State</label>
+                            <select id="mp-intake-state-select">
+                                <option value="MP">Madhya Pradesh (MP)</option>
+                                <option value="CG">Chhattisgarh (CG)</option>
+                                <option value="MH">Maharashtra (MH)</option>
+                                <option value="UP">Uttar Pradesh (UPTAC)</option>
+                                <option value="KA">Karnataka (KCET)</option>
+                                <option value="COMEDK">Karnataka (COMEDK)</option>
+                                <option value="TN">Tamil Nadu (TNEA)</option>
+                                <option value="KL">Kerala (KEAM)</option>
+                                <option value="OD">Odisha (OJEE)</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group" style="flex: 2;">
+                            <label for="mp-search">Search College / Branch / Code</label>
+                            <input type="text" id="mp-search" placeholder="e.g. SGSITS, Jabalpur, Computer Science...">
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-district-filter">District</label>
+                            <select id="mp-district-filter">
+                                <option value="ALL">All Districts</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-type-filter">Institute Type</label>
+                            <select id="mp-type-filter">
+                                <option value="ALL">All Types</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-univ-filter">University</label>
+                            <select id="mp-univ-filter">
+                                <option value="ALL">All Universities</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table id="mp-table">
+                            <thead>
+                                <tr>
+                                    <th style="width: 100px;">Code</th>
+                                    <th>Institute Name</th>
+                                    <th>Academic Branch</th>
+                                    <th style="text-align: center; width: 120px;">Total Intake</th>
+                                    <th style="text-align: center; width: 100px;">TFW Seats</th>
+                                    <th style="text-align: center; width: 100px;">EWS Status</th>
+                                    <th style="width: 120px;">Institute Type</th>
+                                    <th>University &amp; District</th>
+                                </tr>
+                            </thead>
+                            <tbody id="mp-body">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="mp-cutoff-section" style="display: none; flex-direction: column; flex: 1; overflow: hidden;">
+                    <div class="score-input-bar" style="margin-bottom: 16px;">
+                        <div class="score-input-group" style="max-width: 150px;">
+                            <label for="mp-cutoff-state-select">State</label>
+                            <select id="mp-cutoff-state-select">
+                                <option value="MP">Madhya Pradesh (MP)</option>
+                                <option value="CG">Chhattisgarh (CG)</option>
+                                <option value="MH">Maharashtra (MH)</option>
+                                <option value="UP">Uttar Pradesh (UPTAC)</option>
+                                <option value="KA">Karnataka (KCET)</option>
+                                <option value="COMEDK">Karnataka (COMEDK)</option>
+                                <option value="TN">Tamil Nadu (TNEA)</option>
+                                <option value="KL">Kerala (KEAM)</option>
+                                <option value="OD">Odisha (OJEE)</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group" style="max-width: 150px;">
+                            <label for="mp-cutoff-round-filter">Round</label>
+                            <select id="mp-cutoff-round-filter">
+                                <option value="ALL">All Rounds</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group" style="flex: 2;">
+                            <label for="mp-cutoff-search">Search College / Branch</label>
+                            <input type="text" id="mp-cutoff-search" placeholder="e.g. SGSITS, CSE, Jabalpur...">
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-cutoff-category-filter">Category</label>
+                            <select id="mp-cutoff-category-filter">
+                                <option value="ALL">All Categories</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-cutoff-domicile-filter">Domicile</label>
+                            <select id="mp-cutoff-domicile-filter">
+                                <option value="ALL">All Domiciles</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-cutoff-type-filter">Institute Type</label>
+                            <select id="mp-cutoff-type-filter">
+                                <option value="ALL">All Types</option>
+                            </select>
+                        </div>
+                        <div class="score-input-group">
+                            <label for="mp-cutoff-class-filter">Class</label>
+                            <select id="mp-cutoff-class-filter">
+                                <option value="ALL">All Classes</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="table-container">
+                        <table id="mp-cutoff-table">
+                            <thead>
+                                <tr>
+                                    <th>Institute Name</th>
+                                    <th>Academic Branch</th>
+                                    <th style="width: 100px; text-align: center;">Category</th>
+                                    <th style="width: 80px; text-align: center;">Class</th>
+                                    <th style="width: 80px; text-align: center;">Gender</th>
+                                    <th style="width: 100px; text-align: center;">Domicile</th>
+                                    <th style="width: 120px; text-align: center;">Opening Rank</th>
+                                    <th style="width: 120px; text-align: center;">Closing Rank</th>
+                                    <th style="width: 180px;">Institute Type</th>
+                                </tr>
+                            </thead>
+                            <tbody id="mp-cutoff-body">
+                                <!-- Populated dynamically -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div id="mp-cutoff-note" style="margin-top: 12px; font-size: 0.85rem; color: var(--text-muted); font-style: italic; padding: 4px 8px; border-left: 3px solid var(--primary); background: rgba(255,255,255,0.02);"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="app.js?v=1.0.3"></script>
+</body>
+</html>
